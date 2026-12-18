@@ -1,0 +1,8 @@
+# Configuración específica del proyecto Eclipse
+.project
+.classpath
+.settings/
+
+# Archivos de compilación Java
+bin/
+*.class
